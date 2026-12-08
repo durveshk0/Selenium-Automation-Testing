@@ -71,7 +71,7 @@ Supported browser values are `chrome` and `edge`.
 ## Installation
 
 ```powershell
-git clone https://github.com/<your-username>/Selenium-Automation-Testing.git
+git clone https://github.com/durveshk0/Selenium-Automation-Testing.git
 cd Selenium-Automation-Testing
 mvn clean compile
 ```
