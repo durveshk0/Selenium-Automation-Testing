@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Test reports and generated artifacts
+test-output/
+UsedCarstarget/
+UsedCars/target/
+**/ExtentReports/
+**/Screenshots/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
